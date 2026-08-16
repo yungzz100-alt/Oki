@@ -1,0 +1,6 @@
+{
+  "name": "AI Video Translator & Burmese Voice Dubber",
+  "description": "Translate video audio into target languages including Burmese (Myanmar) with AI transcription, custom subtitle sync, and voice dubbing.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
